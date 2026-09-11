@@ -2,7 +2,9 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
 
-package com.mycompany.clasevirtual;
+package main;
+
+import algoritmo.PruebaGit;
 
 /**
  *
@@ -11,6 +13,7 @@ package com.mycompany.clasevirtual;
 public class claseVirtual {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+     PruebaGit p = new PruebaGit();
+     p.Prueba();
     }
 }
